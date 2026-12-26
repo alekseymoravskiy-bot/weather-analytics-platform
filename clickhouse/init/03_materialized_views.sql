@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS weather.station_readings_hourly
     max_wind_gust_ms    Float32,
     anomaly_count       UInt64
 )
-ENGINE = SummingMergeTree()
+ENGINE = MergeTree()
 PARTITION BY toYYYYMM(hour)
 ORDER BY (station_id, hour);
 
