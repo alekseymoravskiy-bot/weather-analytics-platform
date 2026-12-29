@@ -65,7 +65,7 @@ End-to-end система потокового сбора, хранения и �
 ### Запуск системы
 ```bash
 # 1) клонировать репозиторий и перейти в корень проекта
-git clone https://github.com/yummymushroom/weather-analytics-platform.git
+git clone https://github.com/alekseymoravskiy-bot/weather-analytics-platform.git
 cd weather-analytics-platform
 
 # 2) cоздать конфигурационный файл из шаблона
@@ -120,6 +120,13 @@ docker compose down -v
 ## 7. Скриншоты работы платформы
 
 ### 7.1. Apache Superset — Realtime Dashboard
+# Дашборд содержит:
+- временной ряд (в т.ч. на данных Materialized View `station_readings_hourly`);
+- разбивку по категориям (bar/pie по городам / типам погоды);
+- таблицу топ-N станций;
+- KPI / Big Number (например, доля аномалий или средняя температура);
+- интерактивный фильтр по городу (или времени).
+
 *Интерактивный дашборд метеоаналитики: временной ряд из Materialized View, распределение измерений по городам, таблица станций и KPI аномалий.*
 
 ![Superset Dashboard](docs/screenshots/01_dashboard_overview.png)
